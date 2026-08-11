@@ -1,0 +1,541 @@
+body{
+    background-color:#121212;
+    color:#ffffff;
+    margin:0;
+    padding:0;
+    font-family:'Poppins',sans-serif;
+}
+
+.logo{
+    
+    width:300px;
+    height:auto;
+}
+
+.menu{
+    display:flex;
+    gap:30px;
+}
+
+.menu a{
+    color:gold;
+    text-decoration:none;
+    margin-right:20px;
+    font-weight:bold;
+}
+
+h2 {
+    color:gold;
+}
+
+a:hover{
+    color:white;
+}
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 40px;
+    border-bottom:2px solid gold;
+    
+}
+
+
+.produtos{
+    text-align:center;
+    padding:60px 10%;
+    margin-top:60px;
+}
+.produtos h2{
+    text-align:center;
+    font-size:42px;
+    color:gold;
+    margin-bottom:10px;
+}
+
+.card{
+    background-color:#1a1a1a;
+    width:300px;
+    padding:20px;
+    border:2px solid gold;
+    border: radius 15px;
+    margin:30px auto;
+}
+
+.cards{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.card{
+    background-color:#1a1a1a;
+    width:300px;
+    padding:20px;
+    border:2px solid gold;
+    border-radius:15px;
+    text-align:center;
+    transition:0.4s;
+    cursor:pointer;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 20px gold;
+}
+
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    border-radius:10px;
+    transition:0.4s;
+}
+
+.card:hover img{
+    transform:scale(1.05);
+}
+
+.card h3{
+    color:gold;
+    margin-top:20px;
+    font-size:24px;
+}
+
+.card p{
+    color:white;
+    line-height:1.6;
+    font-size:16px;
+}
+
+.botao-card{
+    display:inline-block;
+    margin-top:20px;
+    background-color:gold;
+    color:black;
+    padding:12px 25px;
+    border-radius:8px;
+    text-decoration:none;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.botao-card:hover{
+    background-color:white;
+    transform:scale(1.05);
+}
+
+.hero{
+    height:60vb;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:0.80px;
+
+}
+
+.hero h1{
+    color:gold;
+    font-size:52px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:22px;
+    color:white;
+    line-height:35px;
+    margin-bottom:30px;
+}
+
+.botao{
+    display:inline-block;
+    background:gold;
+    color:black;
+    text-decoration:none;
+    padding:15px 35px;
+    border-radius:8px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.botao-banner:hover{
+    background-color:white;
+    transform:scale(1.05),
+}
+
+h1,
+h2,
+.logo{
+    font-family:'Cinzel',serif;
+}
+
+.subtitulo-produtos{
+    color:#d4af37;
+    font-size:20px;
+    margin-top:10px;
+    margin-bottom:40px;
+}
+/*Botão Flutuante do Whatsapp*/
+
+.whatsapp-flutuante{
+    position:fixed;
+    bottom:25px;
+    right:25px;
+    background-color:#25d366;
+    color:#ffffff;
+    padding:12px  20px;
+    border-radius: 50px;
+    text-decoration:none;
+    font-weight:bold;
+    display:flex;
+    align-items: center;
+    gap:10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,3);
+    z-index:9999;
+    transition:transform 0.3s ease;
+}
+
+.whatsapp-flutuante:hover{
+    transform:sacale(1.08);
+}
+
+.whatsapp-icone{
+    width:24px;
+    height:24px;
+}
+
+/*---seção guia de medidas ---*/
+.secao-guia{
+    padding: 60px 20px;
+    background-color:#111111;
+    color:#ffffff;
+    text-align:center;
+    border-top:1px solid #222;
+    border-bottom:1px solid #222;
+}
+
+.guia-container{
+    max-width:1000px;
+    margin: 0 auto;
+
+}
+
+.titulo-secao{
+    font-size: 2rem;
+    color:#d4af37; 
+    margin-bottom:10px;
+    font-family:'Cinzel',serif;
+}
+
+.subtitulo-secao{
+    color:#aaaaaa;
+    margin-bottom: 40px;
+    font-size:1rem;
+}
+
+/* Cards dos Passos*/
+
+.passos-medida {
+    display:flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 50px;
+}
+
+.passo-card{
+    background:#1a1a1a;
+    border:1px solid #333;
+    border-radius: 8px;
+    padding: 25px;
+    flex: 1;
+    min-width: 250px;
+    max-width:300px;
+    box-shadow:0 4px 10px rgba(0,0,0,3);
+}
+
+.passo-numero{
+    width: 45px;
+    height:45px;
+    background-color:#d4af37;
+    color: #000000;
+    font-weight: bold;
+    font-size:1.3rem;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content:center;
+    margin:0 auto 15px auto;
+}
+
+.passo-card h3{
+    color:#ffffff;
+    font-size:1.1rem;
+    margin-bottom:10px;
+}
+
+.passo-card p{
+    color:#bbbbbb;
+    font-size: 0.9rem;
+    line-height:1.5;
+
+}
+
+/*Tabela de Medidas*/
+
+
+.tabela-medidas-box{
+    background-color:#1a1a1a;
+    border:1px solid #d4af37;
+    border-radius: 8px;
+    padding: 25px;
+    max-width: 750px;
+    margin:30px auto;
+    text-align:center;
+    box-shadow:0 4px 15px rgba(0,0,0,5);
+}
+
+.tabela-medidas-box h3{
+    color:#d4af37;
+    font-family:'Cinzel',serif;
+    font-size:1.3rem;
+    margin-bottom: 20px;
+}
+
+
+.tabela-wrapper {
+    overflow-x:auto;
+}
+
+.tabela-medidas{
+    width:100%;
+    border-collapse: collapse;
+    margin-bottom:15px;
+}
+
+.tabela-medidas th{
+    background-color:#262626;
+    color:#d4af37;
+    padding:12px;
+    font-weight:bold;
+    border:1px solid #333;
+    font-size:0,95rem;
+    text-align:center;
+}
+
+.tabela-medidas td{
+    padding:10px;
+    border: 1px solid #333;
+    background-color:#262626;
+    color:#d4af37;
+    font-weight:600;
+}
+
+.tabela-medidas td{
+    color:#dddddd;
+}
+
+.tabela-medidas tbody tr:nth-child(even){
+    background-color:#222222;
+}
+
+.aviso-guia{
+    font-size: 0.85rem;
+    color:#cccccc;
+    margin-bottom: 15px;
+    
+}
+
+
+
+.titulo-catalogo{
+    text-align: center;
+    padding:50px 20px 20px;
+    background-color:#0a0a0a;
+}
+
+.titulo-catalogo h1{
+    font-family:'cinzel',serif;
+    color:#d4af37;
+    font-size:2.2rem;
+    margin-bottom:10px;
+}
+
+.titulo-catalogo p{
+    color:#aaaaaa;
+    font-size:1rem;
+    max-width:600px;
+    margin:0 auto;
+}
+
+.container-catalogo {
+    display:flex!important;
+    flex-wrap: wrap!important;
+    justify-content:flex-start!important;
+    gap:15px!important;
+    width:100%!important;
+    max-width:1200px!important;
+    margin:0 auto!important;
+    padding:20px 10px!important;
+    box-sizing:border-box!important;
+}
+    
+    .cartao-produto{
+    width:280px;
+    box-sizing:border-box;
+    background-color:#1a1a1a;
+    border:1px solid #333333;
+    border-radius:8px;
+    overflow: flex;
+    transition:transform 0.3s ease, border-color 0.3s ease,box-shadow 0.3s;
+    display:flex;
+    flex-direction:column;
+    justify-content: space-between;
+}
+
+.cartao-produto:hover{
+    transform: translateY(-6px);
+    border-color:#d4af37;;
+    box-shadow: 0 8px 20px rgba(212, 175, 55, 0.15);
+}
+
+.imagem-box{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+    overflow:hidden;
+    background-color:#111111;
+}
+
+.imagem-box img{
+    width: 100%;
+    height:100%;
+    object-fit:cover;
+    object-position:center;
+    transition:transform 0.5s ease;
+}
+
+.info-produto{
+    padding:20px;
+    display:flex;
+    flex-direction:column;
+    flex-grow:1;
+}
+
+.tag-metal{
+   align-self:flex-start;
+   background-color:#d4af37;
+   color:#000000;
+   font-size:0.75rem;
+   font-weight:bold;
+   padding:4px 10px;
+   border-radius:4px;
+   margin-bottom:12px;
+   text-transform:uppercase;
+}
+.tag-metal.prata{
+    background-color:#c0c0c0;
+}
+
+.info-produto h3{
+    color:#ffffff;
+    font-size:1.15rem;
+    margin-bottom:8px;
+    font-family:'cinzel',serif;
+}
+
+.descrição-curta{
+    color:#bbbbbb;
+    font-size:0.85rem;
+    line-height:1.4;
+    margin-bottom:15px;
+    flex-grow:1;
+}
+
+.secao-metal{
+    padding: 30px 0;
+}
+
+.titulo-secao{
+    font-family:'cinzel',serif;
+    text-align:center;
+    font-size:1.8rem;
+    margin-bottom:25px;
+}
+
+.titulo-secao.ouro{
+    color:#d4af37;
+    text-shadow:0 0 10px rgba(212,175,55, 0.3);
+}
+
+.titulo-secao.prata{
+    color:#e0e0e0 !important;
+    text-shadow:0 0 10px rgba(212, 175, 55, 0.3);
+}
+
+.titulo-secao.prata span {
+    color:#ffffff;
+    opacity:0.9;
+}
+
+
+.titulo-secao span{
+    font-size:1.1rem;
+    opacity:0.8;
+}
+
+.cartao-produto.cartao-ouro:hover{
+    transform:translatey(-8px);
+    border-color:#d4af37;
+    box-shadow: 0 12px 25px rgba(212, 175, 55, 0.3);
+}
+
+.cartao-produto.cartao-prata:hover{
+    transform: translatey(-8px);
+    border-color:#e0e0e0;
+    box-shadow:0 12px 25px rgba(212, 175, 55, 0.3);
+}
+
+.tag-metal.prata{
+    background-color:#e0e0e0;
+    color:#111111;
+}
+
+.cartao-produto,
+.cartao-ouro,
+.cartao-prata{
+    width:calc(25% - 12px)!important;
+    min-width: 0 !important;
+    box-sizing:border-box !important;
+    margin:0 !important;
+}
+
+.container-filtros{
+    display:flex;
+    justify-content:center;
+    gap: 15px;
+    margin:20px 0 30px 0;
+}
+
+.btn-filtro{
+    background-color:transparent;
+    color:#ffffff;
+    border:1px solid #d4af37;
+    padding: 10px 22px;
+    font-size:0.95rem;
+    font-weight:600;
+    border-radius:25px;
+    cursor:pointer;
+    transition:all 0.3s ease;
+}
+
+.btn-filtro:hover,
+.btn-filtro.ativo{
+    background-color:#d4af37;
+    color:#000000;
+    box-shadow:0 0 10px rgba(212, 175, 55, 0.4);
+}
